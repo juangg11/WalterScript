@@ -1,0 +1,19 @@
+# 1. Test de Función Aleatoria
+entero dado = matematica.aleatorio(1, 6);
+elemento p1 = crear.parrafo("Resultado del dado aleatorio: " + dado);
+body <- p1;
+
+# 2. Test del Bucle "Para" (Tipo For con índice accesible)
+para i desde 1 hasta 5 {
+    elemento lineaLista = crear.parrafo("Línea indexada número: " + i);
+    lineaLista.estilo = "color: #00b0ff; margin-left: 20px;";
+    body <- lineaLista;
+}
+
+# 3. Test del Bucle "Mientras" (Tipo While condicional puro)
+entero energia = 3;
+mientras (energia > 0) {
+    elemento pEnergia = crear.parrafo("Generando energía... Quedan: " + energia);
+    body <- pEnergia;
+    energia = energia - 1;
+}
