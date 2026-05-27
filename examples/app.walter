@@ -1,0 +1,23 @@
+const appRoot: Element = ui.app("#app");
+let clicks: number = 0;
+
+fn handleClick(): void {
+  clicks = clicks + 1;
+  renderCounter(appRoot);
+}
+
+fn renderCounter(root: Element): void {
+  ui.clear(root);
+
+  const title: Element = ui.el("h1", { class: "title" }, ["Walter Script"]);
+  const subtitle: Element = ui.el("p", {}, ["Lenguaje tipado y ordenado para web."]);
+  const counter: Element = ui.el("p", { class: "counter" }, ["Clicks: " + clicks]);
+  const button: Element = ui.el("button", { class: "btn" }, ["Sumar click"]);
+
+  ui.on(button, "click", handleClick);
+
+  const card: Element = ui.el("section", { class: "card" }, [title, subtitle, counter, button]);
+  ui.mount(root, card);
+}
+
+renderCounter(appRoot);

@@ -1,0 +1,14 @@
+{
+  "name": "walter-script",
+  "version": "0.2.0",
+  "description": "Walter Script compiler (.walter -> JavaScript)",
+  "main": "index.js",
+  "bin": {
+    "walter": "walt.js"
+  },
+  "scripts": {
+    "build": "node walt.js build examples/app.walter -o examples/app.js",
+    "check": "node walt.js check examples/app.walter"
+  },
+  "license": "MIT"
+}
